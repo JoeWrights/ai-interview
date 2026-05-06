@@ -29,3 +29,6 @@ yarn-error.log*
 # Coverage / reports
 coverage/
 .nyc_output/
+
+# Local brainstorming companion files
+.superpowers/
